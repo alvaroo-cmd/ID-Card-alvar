@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Member Gym Login</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #2c2a2a;
+      background-image: url(image/gym.png);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    
+    }
+
+    .form-box {
+      background: rgb(240, 234, 234);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+      width: 320px;
+      
+    }
+
+    .form-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 14px 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    /* Trik 1 –Focus Ring & Smooth  */
+
+    .input-group input:focus {
+      border-color: rgb(47, 47, 48);
+    }
+
+    .input-group label {
+      position: absolute;
+      left: 10px;
+      top: 14px;
+      background: white;
+      padding: 0 5px;
+      color: #888;
+      transition: .3s;
+      pointer-events: none;
+    }
+
+    /* Trik 2- Floating Label */
+
+    .input-group input:focus+label,
+    .input-group input:not(:placeholder-shown)+label {
+      top: -10px;
+      font-size: 12px;
+      color: rgb(48, 48, 49);
+    }
+
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: rgb(68, 68, 68);
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: .9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="form-box">
+    <h2>Member Gym</h2>
+
+    <form>
+      <div class="input-group">
+        <input type="text" placeholder=" ">
+        <label>Username</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" placeholder=" ">
+        <label>Password</label>
+      </div>
+
+      <button type="submit">Masuk</button>
+    </form>
+  </div>
+
+</body>
+
+</html>
